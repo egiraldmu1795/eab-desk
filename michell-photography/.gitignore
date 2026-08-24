@@ -1,0 +1,21 @@
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Originals — keep RAW/full-res masters out of git.
+# Only web-sized exports belong in images/.
+*.CR2
+*.CR3
+*.NEF
+*.ARW
+*.RAF
+*.DNG
+*.psd
+*.xmp
+originals/
+exports/
